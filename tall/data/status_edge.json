@@ -1,47 +1,47 @@
 {
  "bluesky": {
-  "melding": "Failed to fetch",
-  "ok": false,
-  "sist_ok": "2026-12-04T11:51:59Z"
+  "melding": "",
+  "ok": true,
+  "sist_ok": "2026-12-05T13:55:06Z"
  },
  "facebook": {
-  "melding": "fant ingen tall",
-  "ok": false,
-  "sist_ok": "2026-12-04T11:51:59Z"
+  "melding": "",
+  "ok": true,
+  "sist_ok": "2026-12-05T13:55:06Z"
  },
  "instagram": {
-  "melding": "Failed to fetch",
-  "ok": false,
-  "sist_ok": "2026-12-04T11:51:59Z"
+  "melding": "",
+  "ok": true,
+  "sist_ok": "2026-12-05T13:55:06Z"
  },
  "linkedin": {
-  "melding": "Failed to fetch",
-  "ok": false,
-  "sist_ok": "2026-12-04T11:51:59Z"
+  "melding": "",
+  "ok": true,
+  "sist_ok": "2026-12-05T13:55:06Z"
  },
  "mastodon": {
-  "melding": "Failed to fetch",
-  "ok": false,
-  "sist_ok": "2026-12-04T11:51:59Z"
+  "melding": "",
+  "ok": true,
+  "sist_ok": "2026-12-05T13:55:06Z"
  },
  "researchgate": {
-  "melding": "Failed to fetch",
+  "melding": "www.researchgate.net svarte 403",
   "ok": false,
   "sist_ok": "2026-12-04T11:51:59Z"
  },
  "scholar": {
-  "melding": "Failed to fetch",
-  "ok": false,
-  "sist_ok": "2026-12-04T11:51:59Z"
+  "melding": "",
+  "ok": true,
+  "sist_ok": "2026-12-05T13:55:06Z"
  },
  "tiktok": {
-  "melding": "Failed to fetch",
+  "melding": "fikk en annen profil",
   "ok": false,
   "sist_ok": "2026-11-29T13:17:50Z"
  },
  "x": {
-  "melding": "Failed to fetch",
-  "ok": false,
-  "sist_ok": "2026-12-04T11:51:59Z"
+  "melding": "",
+  "ok": true,
+  "sist_ok": "2026-12-05T13:55:06Z"
  }
 }
