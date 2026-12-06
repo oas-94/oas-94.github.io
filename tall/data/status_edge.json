@@ -2,37 +2,37 @@
  "bluesky": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-05T13:55:06Z"
+  "sist_ok": "2026-12-06T09:45:27Z"
  },
  "facebook": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-05T13:55:06Z"
+  "sist_ok": "2026-12-06T09:45:27Z"
  },
  "instagram": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-05T13:55:06Z"
+  "sist_ok": "2026-12-06T09:45:27Z"
  },
  "linkedin": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-05T13:55:06Z"
+  "sist_ok": "2026-12-06T09:45:27Z"
  },
  "mastodon": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-05T13:55:06Z"
+  "sist_ok": "2026-12-06T09:45:27Z"
  },
  "researchgate": {
-  "melding": "www.researchgate.net svarte 403",
-  "ok": false,
-  "sist_ok": "2026-12-04T11:51:59Z"
+  "melding": "",
+  "ok": true,
+  "sist_ok": "2026-12-06T09:45:27Z"
  },
  "scholar": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-05T13:55:06Z"
+  "sist_ok": "2026-12-06T09:45:27Z"
  },
  "tiktok": {
   "melding": "fikk en annen profil",
@@ -42,6 +42,6 @@
  "x": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-05T13:55:06Z"
+  "sist_ok": "2026-12-06T09:45:27Z"
  }
 }
