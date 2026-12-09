@@ -2,37 +2,37 @@
  "bluesky": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-09T08:58:45Z"
+  "sist_ok": "2026-12-09T10:06:52Z"
  },
  "facebook": {
-  "melding": "",
-  "ok": true,
+  "melding": "fant ingen tall",
+  "ok": false,
   "sist_ok": "2026-12-09T08:58:45Z"
  },
  "instagram": {
-  "melding": "svaret var ikke JSON: <!DOCTYPE html><html class=\"_9dls _ar44\" lang=\"nb\" dir=\"ltr\"><head><link data-de",
+  "melding": "Instagram er satt på pause (kontoen ble låst)",
   "ok": false,
   "sist_ok": "2026-12-07T08:41:59Z"
  },
  "linkedin": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-09T08:58:45Z"
+  "sist_ok": "2026-12-09T10:06:52Z"
  },
  "mastodon": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-09T08:58:45Z"
+  "sist_ok": "2026-12-09T10:06:52Z"
  },
  "researchgate": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-09T08:58:45Z"
+  "sist_ok": "2026-12-09T10:06:52Z"
  },
  "scholar": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-09T08:58:45Z"
+  "sist_ok": "2026-12-09T10:06:52Z"
  },
  "tiktok": {
   "melding": "fikk en annen profil",
@@ -42,6 +42,6 @@
  "x": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-09T08:58:45Z"
+  "sist_ok": "2026-12-09T10:06:52Z"
  }
 }
