@@ -2,6 +2,39 @@
  "bluesky": [
   {
    "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4oxmigr6s25",
+   "kommentarer": 0,
+   "likes": 0,
+   "sitater": 0,
+   "svar": true,
+   "tekst": "Sjekket ut X også, men miljøene der virker å være veldig annerledes.",
+   "tid": "2026-12-15T07:49:12.143Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4oxmigr6s25"
+  },
+  {
+   "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4ovobzdqc25",
+   "kommentarer": 1,
+   "likes": 1,
+   "sitater": 0,
+   "svar": true,
+   "tekst": "Gjerne!",
+   "tid": "2026-12-15T07:14:25.035Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4ovobzdqc25"
+  },
+  {
+   "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4nvjuqnyc2b",
+   "kommentarer": 1,
+   "likes": 1,
+   "sitater": 0,
+   "svar": false,
+   "tekst": "Lenge siden jeg har vært på Bluesky nå. Hvordan er stemningen? Er det like mange folk her?",
+   "tid": "2026-12-14T21:39:17.161Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4nvjuqnyc2b"
+  },
+  {
+   "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3mcroprxwys2v",
    "kommentarer": 0,
    "likes": 2,
@@ -515,14 +548,25 @@
  "linkedin": [
   {
    "delinger": 0,
+   "id": "urn:li:activity:7538286448152825856",
+   "kommentarer": 0,
+   "likes": 1,
+   "svar": false,
+   "tekst": "Interessant innlegg fra Kristian Øen og Sara Brøvig Østby ved NLA Høgskolen i Bergen:",
+   "tid": "2026-12-14T16:59:03.829Z",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538286448152825856/",
+   "visninger": 288
+  },
+  {
+   "delinger": 0,
    "id": "urn:li:activity:7537832036120580096",
    "kommentarer": 1,
-   "likes": 14,
+   "likes": 18,
    "svar": false,
    "tekst": "Temaet er alvorlig, men jeg skal ikke late som det ikke er stas å få antatt egen kronikk i Aftenposten. Også i papiravisa da!\n\nDe to hovedpoengene mine i teksten er:\n\n🏥 Vold og trusler i skolen bør først og fremst forstås som et helsespørsmål, der skolene mangler tilstrekkelig h",
    "tid": "2026-12-13T10:53:23.558Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537832036120580096/",
-   "visninger": 370
+   "visninger": 485
   },
   {
    "delinger": 0,
@@ -533,7 +577,7 @@
    "tekst": "Ble tidligere i dag intervjuet av P3 Pønsj om vold og trusler i skolen, et tema som har fått mye oppmerksomhet etter TV 2s saker om avviksmeldinger. Lenke til episoden i kommentarfeltet.",
    "tid": "2026-11-30T14:15:30.183Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533171856619577345/",
-   "visninger": 562
+   "visninger": 570
   },
   {
    "delinger": 1,
@@ -544,7 +588,7 @@
    "tekst": "Det har vært mye snakk om vold og trusler i skolen den siste tiden.\n\nHeldigvis har jeg og Elin Borg allerede skrevet en rapport om temaet på oppdrag fra Utdanningsdirektoratet som du kan lese her: https://lnkd.in/eN9NXNy2.\n\nDer fant vi blant annet at hele 80 prosent av rektorene ",
    "tid": "2026-11-25T08:05:53.348Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531266900904038400/",
-   "visninger": 3280
+   "visninger": 3297
   },
   {
    "delinger": 1,
@@ -555,7 +599,7 @@
    "tekst": "Kudos til Hamar Arbeiderblad for å sette søkelys på en så viktig sak som vold og trusler i norsk skole.",
    "tid": "2026-11-07T07:08:51.344Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7524729566398087168/",
-   "visninger": 693
+   "visninger": 694
   },
   {
    "delinger": 0,
@@ -566,7 +610,7 @@
    "tekst": "Hedda Ulvness framstiller lavere boligpriser som noe negativt. Det er det ikke. Fallende priser er et sunnhetstegn. Inflasjonen er fortsatt for høy, og det er på tide at Norges Bank tør å heve renta dit den bør være. Da må sentralbanken stå imot presset fra dem som har gjeld til ",
    "tid": "2026-09-22T06:28:13.097Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7508049497831194624/",
-   "visninger": 396
+   "visninger": 397
   },
   {
    "delinger": 0,
@@ -577,7 +621,7 @@
    "tekst": "Bolig er en investering og bør beskattes og verdisettes på samme måte som andre investeringsobjekter. Det er alt for enkelt å gjemme store formuer i bolig.\n\nFem millioner i bolig teller som 1,25 millioner. Fem millioner i aksjer teller som fire. Samme formue, svært ulik skatt.\n\nI",
    "tid": "2026-09-18T05:34:24.587Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7506586405016432640/",
-   "visninger": 531
+   "visninger": 533
   },
   {
    "delinger": 0,
@@ -588,7 +632,7 @@
    "tekst": "jeg nekter å tro at dette er skrevet uironisk",
    "tid": "2025-09-06T14:56:24.780Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7370107612425719808/",
-   "visninger": 665
+   "visninger": 666
   },
   {
    "delinger": 0,
@@ -599,7 +643,7 @@
    "tekst": "Rapporten \"Spørsmål til Skole-Norge våren 2025\" er nå ute! Her kan du lese om blant annet demokrati og medvirkning, folkehelse og livsmestring, samt kvalitet i SFO.\n\nEt særlig interessant funn er at syv av ti skoleledere oppgir at de har utfordringer med grov språkbruk blant elev",
    "tid": "2025-06-26T10:38:07.339Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7343950685123633152/",
-   "visninger": 484
+   "visninger": 486
   },
   {
    "delinger": 0,
