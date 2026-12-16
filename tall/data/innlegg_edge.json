@@ -15,7 +15,7 @@
    "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4s2anikk22b",
    "kommentarer": 1,
-   "likes": 1,
+   "likes": 2,
    "sitater": 0,
    "svar": false,
    "tekst": "Jeg savnet et sted å finne norske samfunnsforskere, så jeg laget dette. 47 aktive forskere, institutter og fagmiljøer innen samfunnsfag, utdanning, jus og økonomi.\n\nHvem mangler?\n\nbsky.app/starter-pack...",
@@ -1259,7 +1259,7 @@
    "tekst": "Interessant innlegg fra Kristian Øen og Sara Brøvig Østby ved NLA Høgskolen i Bergen:",
    "tid": "2026-12-14T16:59:03.829Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538286448152825856/",
-   "visninger": 383
+   "visninger": 384
   },
   {
    "delinger": 0,
@@ -1270,7 +1270,7 @@
    "tekst": "Temaet er alvorlig, men jeg skal ikke late som det ikke er stas å få antatt egen kronikk i Aftenposten. Også i papiravisa da!\n\nDe to hovedpoengene mine i teksten er:\n\n🏥 Vold og trusler i skolen bør først og fremst forstås som et helsespørsmål, der skolene mangler tilstrekkelig h",
    "tid": "2026-12-13T10:53:23.558Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537832036120580096/",
-   "visninger": 638
+   "visninger": 639
   },
   {
    "delinger": 0,
@@ -1281,7 +1281,7 @@
    "tekst": "Ble tidligere i dag intervjuet av P3 Pønsj om vold og trusler i skolen, et tema som har fått mye oppmerksomhet etter TV 2s saker om avviksmeldinger. Lenke til episoden i kommentarfeltet.",
    "tid": "2026-11-30T14:15:30.183Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533171856619577345/",
-   "visninger": 602
+   "visninger": 603
   },
   {
    "delinger": 1,
@@ -1373,6 +1373,16 @@
   }
  ],
  "mastodon": [
+  {
+   "delinger": 0,
+   "id": "117796188833433123",
+   "kommentarer": 0,
+   "likes": 0,
+   "svar": true,
+   "tekst": "@ cmyrland ahh da skjønner jeg! Det gir mening",
+   "tid": "2026-12-16T13:19:57.782Z",
+   "url": "https://mastodon.social/@orjansamuelsen/117796188833433123"
+  },
   {
    "delinger": 0,
    "id": "117796141265245484",
@@ -1616,8 +1626,8 @@
   {
    "delinger": 18,
    "id": "117791162136911645",
-   "kommentarer": 8,
-   "likes": 44,
+   "kommentarer": 9,
+   "likes": 45,
    "svar": false,
    "tekst": "Dette er en konkurranse. Jeg poster samme post på Bluesky, X, Threads og Mastodon. Den som får flest reaksjoner vinner. Jeg blir værende på den kontoen som vinner og dropper de andre.",
    "tid": "2026-12-15T16:01:36.496Z",
