@@ -2,6 +2,39 @@
  "bluesky": [
   {
    "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4s2bjoa2k2w",
+   "kommentarer": 0,
+   "likes": 0,
+   "sitater": 0,
+   "svar": true,
+   "tekst": "Med blant andre @olavtorvund.bsky.social @hfmarthinussen.bsky.social @kunstjonas.bsky.social @ingridwergeland.bsky.social @bentsofus.bsky.social @marielken.bsky.social @espendholsen.bsky.social",
+   "tid": "2026-12-16T13:14:44.778Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4s2bjoa2k2w"
+  },
+  {
+   "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4s2anikk22b",
+   "kommentarer": 1,
+   "likes": 1,
+   "sitater": 0,
+   "svar": false,
+   "tekst": "Jeg savnet et sted å finne norske samfunnsforskere, så jeg laget dette. 47 aktive forskere, institutter og fagmiljøer innen samfunnsfag, utdanning, jus og økonomi.\n\nHvem mangler?\n\nbsky.app/starter-pack...",
+   "tid": "2026-12-16T13:14:15.232Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4s2anikk22b"
+  },
+  {
+   "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4rwyhv77k2b",
+   "kommentarer": 1,
+   "likes": 1,
+   "sitater": 0,
+   "svar": true,
+   "tekst": "Takk for tips! Skal bruke den!",
+   "tid": "2026-12-16T12:15:59.694Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4rwyhv77k2b"
+  },
+  {
+   "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4roegnmtk25",
    "kommentarer": 1,
    "likes": 0,
@@ -26,7 +59,7 @@
    "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4rlqhnhoc2m",
    "kommentarer": 0,
-   "likes": 0,
+   "likes": 1,
    "sitater": 0,
    "svar": true,
    "tekst": "Jøss! Det er da noe",
@@ -69,7 +102,7 @@
   {
    "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4rgkgzqjs2p",
-   "kommentarer": 1,
+   "kommentarer": 2,
    "likes": 2,
    "sitater": 0,
    "svar": true,
@@ -168,7 +201,7 @@
   {
    "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4rf5s2f5c2y",
-   "kommentarer": 1,
+   "kommentarer": 2,
    "likes": 0,
    "sitater": 0,
    "svar": true,
@@ -213,7 +246,7 @@
    "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4rdzg2x6c2z",
    "kommentarer": 1,
-   "likes": 1,
+   "likes": 2,
    "sitater": 0,
    "svar": true,
    "tekst": "Ja, men jeg vil ha meningene til frp'ere også i monitor. Da får vi bredde i diskusjonene",
@@ -234,7 +267,7 @@
   {
    "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4rclgdgjs2m",
-   "kommentarer": 2,
+   "kommentarer": 4,
    "likes": 1,
    "sitater": 0,
    "svar": true,
@@ -245,7 +278,7 @@
   {
    "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4rbwhxmjk2m",
-   "kommentarer": 0,
+   "kommentarer": 1,
    "likes": 0,
    "sitater": 0,
    "svar": true,
@@ -290,7 +323,7 @@
    "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4qbz2vipk2m",
    "kommentarer": 1,
-   "likes": 1,
+   "likes": 2,
    "sitater": 0,
    "svar": false,
    "tekst": "Mikroblogging har gått i oppløsning som felles debattarena mener Claude",
@@ -366,7 +399,7 @@
   {
    "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4q4ctszbk23",
-   "kommentarer": 2,
+   "kommentarer": 3,
    "likes": 0,
    "sitater": 0,
    "svar": true,
@@ -499,7 +532,7 @@
    "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4pxcvcors23",
    "kommentarer": 2,
-   "likes": 3,
+   "likes": 4,
    "sitater": 0,
    "svar": true,
    "tekst": "Kan meddele at det faktisk er Mastodon som foreløpig gir Bluesky hardest kamp!",
@@ -628,11 +661,11 @@
    "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4ptz6sah223"
   },
   {
-   "delinger": 12,
+   "delinger": 13,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4pt3bglms23",
    "kommentarer": 8,
-   "likes": 119,
-   "sitater": 1,
+   "likes": 125,
+   "sitater": 2,
    "svar": false,
    "tekst": "Dette er en konkurranse. Jeg poster samme post på Bluesky, X, Threads og Mastodon. Den som får flest reaksjoner vinner.\n\nJeg blir værende på den kontoen som vinner og dropper de andre.",
    "tid": "2026-12-15T16:00:39.144Z",
@@ -641,8 +674,8 @@
   {
    "delinger": 7,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4pr56qqds23",
-   "kommentarer": 12,
-   "likes": 30,
+   "kommentarer": 13,
+   "likes": 32,
    "sitater": 0,
    "svar": false,
    "tekst": "Jeg prøver å finne ut av hva som er best å bruke av Bluesky, X, Mastodon og Threads. Any takes?\n\nKanskje det også er noen som husker meg fra Twitter tiden før Elon Musk tok over?\n\nUansett, jeg er sosiolog og forsker på vold og trusler i skolen. Skrev en kronikk i Aftenposten om t",
@@ -1191,7 +1224,7 @@
   {
    "id": "18063428867023233",
    "kommentarer": 1,
-   "likes": 22,
+   "likes": 23,
    "tekst": "",
    "tid": "2025-05-17T16:12:55Z",
    "type": "CAROUSEL_ALBUM",
@@ -1226,7 +1259,7 @@
    "tekst": "Interessant innlegg fra Kristian Øen og Sara Brøvig Østby ved NLA Høgskolen i Bergen:",
    "tid": "2026-12-14T16:59:03.829Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538286448152825856/",
-   "visninger": 379
+   "visninger": 383
   },
   {
    "delinger": 0,
@@ -1237,7 +1270,7 @@
    "tekst": "Temaet er alvorlig, men jeg skal ikke late som det ikke er stas å få antatt egen kronikk i Aftenposten. Også i papiravisa da!\n\nDe to hovedpoengene mine i teksten er:\n\n🏥 Vold og trusler i skolen bør først og fremst forstås som et helsespørsmål, der skolene mangler tilstrekkelig h",
    "tid": "2026-12-13T10:53:23.558Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537832036120580096/",
-   "visninger": 631
+   "visninger": 638
   },
   {
    "delinger": 0,
@@ -1259,7 +1292,7 @@
    "tekst": "Det har vært mye snakk om vold og trusler i skolen den siste tiden.\n\nHeldigvis har jeg og Elin Borg allerede skrevet en rapport om temaet på oppdrag fra Utdanningsdirektoratet som du kan lese her: https://lnkd.in/eN9NXNy2.\n\nDer fant vi blant annet at hele 80 prosent av rektorene ",
    "tid": "2026-11-25T08:05:53.348Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531266900904038400/",
-   "visninger": 3337
+   "visninger": 3338
   },
   {
    "delinger": 1,
@@ -1340,6 +1373,26 @@
   }
  ],
  "mastodon": [
+  {
+   "delinger": 0,
+   "id": "117796141265245484",
+   "kommentarer": 2,
+   "likes": 0,
+   "svar": true,
+   "tekst": "@ gaute @ Piraya @ cmyrland Jeg må innrømme at jeg ikke skjønner helt poenget. Hva oppnår jeg med å bytte til oslo town f.eks?",
+   "tid": "2026-12-16T13:07:51.954Z",
+   "url": "https://mastodon.social/@orjansamuelsen/117796141265245484"
+  },
+  {
+   "delinger": 0,
+   "id": "117795887843797494",
+   "kommentarer": 1,
+   "likes": 0,
+   "svar": true,
+   "tekst": "@ sotolf var mest ment som en test for egen del. Men skjønner at du kan ha den meningen",
+   "tid": "2026-12-16T12:03:25.036Z",
+   "url": "https://mastodon.social/@orjansamuelsen/117795887843797494"
+  },
   {
    "delinger": 0,
    "id": "117795336417112985",
@@ -1561,10 +1614,10 @@
    "url": "https://mastodon.social/@orjansamuelsen/117791166730213802"
   },
   {
-   "delinger": 16,
+   "delinger": 18,
    "id": "117791162136911645",
-   "kommentarer": 7,
-   "likes": 41,
+   "kommentarer": 8,
+   "likes": 44,
    "svar": false,
    "tekst": "Dette er en konkurranse. Jeg poster samme post på Bluesky, X, Threads og Mastodon. Den som får flest reaksjoner vinner. Jeg blir værende på den kontoen som vinner og dropper de andre.",
    "tid": "2026-12-15T16:01:36.496Z",
