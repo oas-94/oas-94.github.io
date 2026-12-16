@@ -6,14 +6,14 @@
  "per_aar": {
   "2022": 3,
   "2023": 5,
-  "2024": 12,
+  "2024": 13,
   "2025": 21,
-  "2026": 32
+  "2026": 34
  },
  "publikasjoner": [
   {
    "aar": 2023,
-   "siteringer": 28,
+   "siteringer": 29,
    "tittel": "Fravær som vekker bekymring: Skoleeieres og skolelederes inntrykk og forståelse av fraværssituasjonen i Skole-Norge"
   },
   {
@@ -50,6 +50,11 @@
    "aar": 2023,
    "siteringer": 3,
    "tittel": "Deltakerundersøkelsen for den nasjonale rektorutdanningen 2022. Resultater fra en spørreundersøkelse til deltakere på rektorutdanningen"
+  },
+  {
+   "aar": 2023,
+   "siteringer": 2,
+   "tittel": "Deltakerundersøkelsen for yrkesfaglærere 2023: Resultater fra en spørreundersøkelse til deltakere på videreutdanningstilbud i strategien Yrkesfaglærerløftet"
   },
   {
    "aar": 2022,
@@ -109,11 +114,6 @@
   {
    "aar": 2023,
    "siteringer": 0,
-   "tittel": "Deltakerundersøkelsen for yrkesfaglærere 2023: Resultater fra en spørreundersøkelse til deltakere på videreutdanningstilbud i strategien Yrkesfaglærerløftet"
-  },
-  {
-   "aar": 2023,
-   "siteringer": 0,
    "tittel": "Spørsmål til Skole-Norge: Analyser og resultater fra Utdanningsdirektoratets spørreundersøkelse til skoler og skoleeiere våren 2023"
   },
   {
@@ -152,7 +152,7 @@
    "tittel": "Hvordan kan Synkende Fruktbarhet Forstås ut fra Generell Sosiologisk Teori?"
   }
  ],
- "siteringer": 75,
- "siteringer_5aar": 74,
- "tid": "2026-12-15T08:57:15Z"
+ "siteringer": 78,
+ "siteringer_5aar": 77,
+ "tid": "2026-12-16T10:13:00Z"
 }
