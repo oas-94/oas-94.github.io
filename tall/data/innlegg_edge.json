@@ -2,9 +2,97 @@
  "bluesky": [
   {
    "delinger": 0,
-   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4s2bjoa2k2w",
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4sg2vvtgs2u",
    "kommentarer": 0,
    "likes": 0,
+   "sitater": 0,
+   "svar": true,
+   "tekst": "Du fremstilte det som en ufravikelig sannhet. Poenget mitt er at det kan være annerledes. Vi har bare ikke noe nå. Dessuten er vel Mastodon noe i nærheten av non-profit",
+   "tid": "2026-12-16T16:45:47.632Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4sg2vvtgs2u"
+  },
+  {
+   "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4sfifhkfk2u",
+   "kommentarer": 1,
+   "likes": 0,
+   "sitater": 0,
+   "svar": true,
+   "tekst": "Gamle Twitter var jo nesten det da",
+   "tid": "2026-12-16T16:35:26.407Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4sfifhkfk2u"
+  },
+  {
+   "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4sfdxbjss2u",
+   "kommentarer": 1,
+   "likes": 0,
+   "sitater": 0,
+   "svar": true,
+   "tekst": "Interessant. Hva het dette teamet? Vet du hvorfor det ble lagt ned?",
+   "tid": "2026-12-16T16:32:57.311Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4sfdxbjss2u"
+  },
+  {
+   "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4sernl22c2u",
+   "kommentarer": 0,
+   "likes": 1,
+   "sitater": 0,
+   "svar": true,
+   "tekst": "Satt nettopp opp akkurat det samme. Så nå finnes det en bridge konto av denne kontoen på Mastodon",
+   "tid": "2026-12-16T16:22:43.155Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4sernl22c2u"
+  },
+  {
+   "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4scmqwr4s2b",
+   "kommentarer": 1,
+   "likes": 1,
+   "sitater": 0,
+   "svar": true,
+   "tekst": "Bra tips! Tar det med meg",
+   "tid": "2026-12-16T15:44:11.432Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4scmqwr4s2b"
+  },
+  {
+   "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4s7ymopvc2c",
+   "kommentarer": 1,
+   "likes": 1,
+   "sitater": 0,
+   "svar": true,
+   "tekst": "Takket være tips og litt graving er vi nå 123",
+   "tid": "2026-12-16T14:57:08.402Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4s7ymopvc2c"
+  },
+  {
+   "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4s7ffglf22c",
+   "kommentarer": 1,
+   "likes": 1,
+   "sitater": 0,
+   "svar": true,
+   "tekst": "Lagt til 23 til, nå er vi 70. Tusen takk @olepetter.bsky.social! Flere som mangler?",
+   "tid": "2026-12-16T14:46:23.261Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4s7ffglf22c"
+  },
+  {
+   "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4s75l6z722c",
+   "kommentarer": 0,
+   "likes": 1,
+   "sitater": 0,
+   "svar": true,
+   "tekst": "Takker!",
+   "tid": "2026-12-16T14:42:00.869Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4s75l6z722c"
+  },
+  {
+   "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4s2bjoa2k2w",
+   "kommentarer": 0,
+   "likes": 1,
    "sitater": 0,
    "svar": true,
    "tekst": "Med blant andre @olavtorvund.bsky.social @hfmarthinussen.bsky.social @kunstjonas.bsky.social @ingridwergeland.bsky.social @bentsofus.bsky.social @marielken.bsky.social @espendholsen.bsky.social",
@@ -12,10 +100,10 @@
    "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4s2bjoa2k2w"
   },
   {
-   "delinger": 0,
+   "delinger": 3,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4s2anikk22b",
-   "kommentarer": 1,
-   "likes": 2,
+   "kommentarer": 3,
+   "likes": 14,
    "sitater": 0,
    "svar": false,
    "tekst": "Jeg savnet et sted å finne norske samfunnsforskere, så jeg laget dette. 47 aktive forskere, institutter og fagmiljøer innen samfunnsfag, utdanning, jus og økonomi.\n\nHvem mangler?\n\nbsky.app/starter-pack...",
@@ -213,7 +301,7 @@
    "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4rf2bli422y",
    "kommentarer": 0,
-   "likes": 0,
+   "likes": 1,
    "sitater": 0,
    "svar": true,
    "tekst": "Ble en kommentar da :)",
@@ -267,7 +355,7 @@
   {
    "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4rclgdgjs2m",
-   "kommentarer": 4,
+   "kommentarer": 6,
    "likes": 1,
    "sitater": 0,
    "svar": true,
@@ -313,7 +401,7 @@
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4qeqbvl222m",
    "kommentarer": 1,
    "likes": 0,
-   "sitater": 0,
+   "sitater": 1,
    "svar": true,
    "tekst": "Overraskende bra konkurranse fra Mastodon. Må også ta med i betraktningen at jeg hadde 108 følgere på Bluesky (tror jeg?) og bare 41 på Mastodon",
    "tid": "2026-12-15T21:16:37.887Z",
@@ -399,8 +487,8 @@
   {
    "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4q4ctszbk23",
-   "kommentarer": 3,
-   "likes": 0,
+   "kommentarer": 4,
+   "likes": 1,
    "sitater": 0,
    "svar": true,
    "tekst": "Har du tips til noen gode feeder?",
@@ -653,7 +741,7 @@
    "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4ptz6sah223",
    "kommentarer": 2,
-   "likes": 6,
+   "likes": 7,
    "sitater": 0,
    "svar": true,
    "tekst": "Interessant! Syns det er så forvirrende med både Bluesky, X, Threads og Mastodon. Vanskelig å skjønne hvor folk er. Men virker som det kanskje er flest av… hva skal man si… de gamle Twitter folka på Bluesky?",
@@ -661,10 +749,10 @@
    "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4ptz6sah223"
   },
   {
-   "delinger": 13,
+   "delinger": 15,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4pt3bglms23",
-   "kommentarer": 8,
-   "likes": 125,
+   "kommentarer": 11,
+   "likes": 143,
    "sitater": 2,
    "svar": false,
    "tekst": "Dette er en konkurranse. Jeg poster samme post på Bluesky, X, Threads og Mastodon. Den som får flest reaksjoner vinner.\n\nJeg blir værende på den kontoen som vinner og dropper de andre.",
@@ -672,10 +760,10 @@
    "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n4pt3bglms23"
   },
   {
-   "delinger": 7,
+   "delinger": 8,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4pr56qqds23",
    "kommentarer": 13,
-   "likes": 32,
+   "likes": 35,
    "sitater": 0,
    "svar": false,
    "tekst": "Jeg prøver å finne ut av hva som er best å bruke av Bluesky, X, Mastodon og Threads. Any takes?\n\nKanskje det også er noen som husker meg fra Twitter tiden før Elon Musk tok over?\n\nUansett, jeg er sosiolog og forsker på vold og trusler i skolen. Skrev en kronikk i Aftenposten om t",
@@ -1215,7 +1303,7 @@
   {
    "id": "18000087986800412",
    "kommentarer": 0,
-   "likes": 28,
+   "likes": 29,
    "tekst": "",
    "tid": "2025-07-01T16:34:03Z",
    "type": "CAROUSEL_ALBUM",
@@ -1224,7 +1312,7 @@
   {
    "id": "18063428867023233",
    "kommentarer": 1,
-   "likes": 23,
+   "likes": 24,
    "tekst": "",
    "tid": "2025-05-17T16:12:55Z",
    "type": "CAROUSEL_ALBUM",
@@ -1233,7 +1321,7 @@
   {
    "id": "18380088727136562",
    "kommentarer": 0,
-   "likes": 12,
+   "likes": 13,
    "tekst": "",
    "tid": "2025-05-12T16:59:56Z",
    "type": "IMAGE",
@@ -1242,7 +1330,7 @@
   {
    "id": "18085569175567822",
    "kommentarer": 4,
-   "likes": 22,
+   "likes": 23,
    "tekst": "",
    "tid": "2025-05-02T15:07:06Z",
    "type": "IMAGE",
@@ -1259,7 +1347,7 @@
    "tekst": "Interessant innlegg fra Kristian Øen og Sara Brøvig Østby ved NLA Høgskolen i Bergen:",
    "tid": "2026-12-14T16:59:03.829Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538286448152825856/",
-   "visninger": 384
+   "visninger": 387
   },
   {
    "delinger": 0,
@@ -1270,7 +1358,7 @@
    "tekst": "Temaet er alvorlig, men jeg skal ikke late som det ikke er stas å få antatt egen kronikk i Aftenposten. Også i papiravisa da!\n\nDe to hovedpoengene mine i teksten er:\n\n🏥 Vold og trusler i skolen bør først og fremst forstås som et helsespørsmål, der skolene mangler tilstrekkelig h",
    "tid": "2026-12-13T10:53:23.558Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537832036120580096/",
-   "visninger": 639
+   "visninger": 649
   },
   {
    "delinger": 0,
@@ -1281,7 +1369,7 @@
    "tekst": "Ble tidligere i dag intervjuet av P3 Pønsj om vold og trusler i skolen, et tema som har fått mye oppmerksomhet etter TV 2s saker om avviksmeldinger. Lenke til episoden i kommentarfeltet.",
    "tid": "2026-11-30T14:15:30.183Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533171856619577345/",
-   "visninger": 603
+   "visninger": 602
   },
   {
    "delinger": 1,
@@ -1292,7 +1380,7 @@
    "tekst": "Det har vært mye snakk om vold og trusler i skolen den siste tiden.\n\nHeldigvis har jeg og Elin Borg allerede skrevet en rapport om temaet på oppdrag fra Utdanningsdirektoratet som du kan lese her: https://lnkd.in/eN9NXNy2.\n\nDer fant vi blant annet at hele 80 prosent av rektorene ",
    "tid": "2026-11-25T08:05:53.348Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531266900904038400/",
-   "visninger": 3338
+   "visninger": 3339
   },
   {
    "delinger": 1,
@@ -1303,7 +1391,7 @@
    "tekst": "Kudos til Hamar Arbeiderblad for å sette søkelys på en så viktig sak som vold og trusler i norsk skole.",
    "tid": "2026-11-07T07:08:51.344Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7524729566398087168/",
-   "visninger": 694
+   "visninger": 695
   },
   {
    "delinger": 0,
@@ -1314,7 +1402,7 @@
    "tekst": "Hedda Ulvness framstiller lavere boligpriser som noe negativt. Det er det ikke. Fallende priser er et sunnhetstegn. Inflasjonen er fortsatt for høy, og det er på tide at Norges Bank tør å heve renta dit den bør være. Da må sentralbanken stå imot presset fra dem som har gjeld til ",
    "tid": "2026-09-22T06:28:13.097Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7508049497831194624/",
-   "visninger": 397
+   "visninger": 398
   },
   {
    "delinger": 0,
@@ -1373,6 +1461,56 @@
   }
  ],
  "mastodon": [
+  {
+   "delinger": 0,
+   "id": "117796508382315059",
+   "kommentarer": 0,
+   "likes": 0,
+   "svar": true,
+   "tekst": "@ sab @ orjansamuelsen.no Takk for det! Dette er absolutt ikke en avgjørelse som er satt i stein.",
+   "tid": "2026-12-16T14:41:13.727Z",
+   "url": "https://mastodon.social/@orjansamuelsen/117796508382315059"
+  },
+  {
+   "delinger": 0,
+   "id": "117796449803870621",
+   "kommentarer": 1,
+   "likes": 1,
+   "svar": false,
+   "tekst": "RE: https:// mastodon.social/@orjansamuelse n/117791162136911645 Konkurransen er over og det var et close race. Jeg er veldig imponert over menneskene og fellesskapet her inne. Jeg syns det er vanskelig å velge Bluesky over Mastodon, men har kommet til konklusjonen om at Bluesky ",
+   "tid": "2026-12-16T14:26:19.877Z",
+   "url": "https://mastodon.social/@orjansamuelsen/117796449803870621"
+  },
+  {
+   "delinger": 0,
+   "id": "117796353905152667",
+   "kommentarer": 0,
+   "likes": 0,
+   "svar": true,
+   "tekst": "@ gaute @ Piraya @ cmyrland Threads forstår jeg meg ikke på",
+   "tid": "2026-12-16T14:01:56.589Z",
+   "url": "https://mastodon.social/@orjansamuelsen/117796353905152667"
+  },
+  {
+   "delinger": 0,
+   "id": "117796348525729140",
+   "kommentarer": 0,
+   "likes": 0,
+   "svar": true,
+   "tekst": "@ Syphilia haha genialt! Ja, redigering av innlegg har kommet som beta funksjon på bsky så jeg",
+   "tid": "2026-12-16T14:00:34.485Z",
+   "url": "https://mastodon.social/@orjansamuelsen/117796348525729140"
+  },
+  {
+   "delinger": 0,
+   "id": "117796344005095832",
+   "kommentarer": 1,
+   "likes": 0,
+   "svar": true,
+   "tekst": "@ sotolf @ Syphilia herregud, live a little",
+   "tid": "2026-12-16T13:59:25.519Z",
+   "url": "https://mastodon.social/@orjansamuelsen/117796344005095832"
+  },
   {
    "delinger": 0,
    "id": "117796188833433123",
@@ -1626,7 +1764,7 @@
   {
    "delinger": 18,
    "id": "117791162136911645",
-   "kommentarer": 9,
+   "kommentarer": 11,
    "likes": 45,
    "svar": false,
    "tekst": "Dette er en konkurranse. Jeg poster samme post på Bluesky, X, Threads og Mastodon. Den som får flest reaksjoner vinner. Jeg blir værende på den kontoen som vinner og dropper de andre.",
@@ -1755,6 +1893,18 @@
   }
  ],
  "x": [
+  {
+   "delinger": 0,
+   "id": "2133230928457871583",
+   "kommentarer": 0,
+   "likes": 0,
+   "sitater": 0,
+   "svar": false,
+   "tekst": "same",
+   "tid": "2026-12-16T16:01:01.000Z",
+   "url": "https://x.com/i/status/2133230928457871583",
+   "visninger": null
+  },
   {
    "delinger": 0,
    "id": "2132868588100784397",
