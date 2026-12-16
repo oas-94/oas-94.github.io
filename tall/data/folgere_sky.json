@@ -16,6 +16,10 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "trygve-t.bsky.social"
   },
+  "did:plc:43t3zvm3lixixcijq3sy2ti5": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "matsbrekke.bsky.social"
+  },
   "did:plc:45ay3sonu3e6kfidykh3tymk": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "bobbyperu.bsky.social"
@@ -24,9 +28,25 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "bjarnebenjaminsen.bsky.social"
   },
+  "did:plc:4q2b323merdvutjmqfjca3pm": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "gladwold.bsky.social"
+  },
   "did:plc:4wz5vzm7wdb3v6qc6icyyz5u": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "akselkv.bsky.social"
+  },
+  "did:plc:5336nnod6n4eoeasgla3vads": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "3lok95.bsky.social"
+  },
+  "did:plc:6xhh5nqsvjkzgfco4eqrjmme": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "larsbhellan.bsky.social"
+  },
+  "did:plc:72jdv4a4nrvzdi2uxxlvgrq6": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "syphilia.bsky.social"
   },
   "did:plc:74o6x7q4ofkr5b6kwb7hvqh7": {
    "forst": "2026-11-27T10:29:42Z",
@@ -35,6 +55,10 @@
   "did:plc:7bioxns523r6m5iwjbtnk7vu": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "frenchbulldogus.bsky.social"
+  },
+  "did:plc:7egxjry4n2c6xwrtgcucfhg3": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "audunlj.bsky.social"
   },
   "did:plc:7wnuqswzv6kngujzjpusvsf5": {
    "forst": "2026-11-27T10:29:42Z",
@@ -48,6 +72,18 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "johnny-randall.bsky.social"
   },
+  "did:plc:amnskyxamacmrp7bmplaey4e": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "anitah2.bsky.social"
+  },
+  "did:plc:aolqielhijsszywjfiqn3box": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "fougner.bsky.social"
+  },
+  "did:plc:aujld2rdgns7bf426w3dnzyw": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "kontorkonsept.bsky.social"
+  },
   "did:plc:b4clxx2tbsqfepizdv2ddfm2": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "tvermes.bsky.social"
@@ -55,6 +91,22 @@
   "did:plc:b4oaxjm26cspkvlfiuscxezf": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "amstray.bsky.social"
+  },
+  "did:plc:b6dj4f7lfwvyvkyfzx3ll3ge": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "yngveinstefjord.bsky.social"
+  },
+  "did:plc:beggb4nyeqcfn3lzhlhtlxtm": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "actionique.eurosky.social"
+  },
+  "did:plc:bfst2m3p6ghl3m4ic6j6jjlh": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "aninehartmann.bsky.social"
+  },
+  "did:plc:blzfqrxlyequsubpfbs5yhgy": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "kajase.bsky.social"
   },
   "did:plc:bpq6ej7s2xedax6f65itwdp2": {
    "forst": "2026-11-27T10:29:42Z",
@@ -72,6 +124,10 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "forsker.bsky.social"
   },
+  "did:plc:d6wur7bxgtiwk2tu7g4aqxvw": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "beritrekve.bsky.social"
+  },
   "did:plc:dgddajknd46fgmydy6xxrgap": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "rupertrivett.bsky.social"
@@ -83,6 +139,14 @@
   "did:plc:dngmfgu75n5jrghh3dorjh2b": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "iharsten.bsky.social"
+  },
+  "did:plc:dsghdfopfoaz3k3nopwxciq4": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "trollkrittida.bsky.social"
+  },
+  "did:plc:dyshssjs4qzxapfylmniqfvx": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "doremus-schafer.bsky.social"
   },
   "did:plc:e56eq6watpxqjfk2psvfgko5": {
    "forst": "2026-11-27T10:29:42Z",
@@ -112,6 +176,10 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "waffles-mcgrawl.bsky.social"
   },
+  "did:plc:i2li6cdqx6mq3od347em3t33": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "sist.eurosky.social"
+  },
   "did:plc:i5jta4oqbv5twpv5ypknceyu": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "festlegen.bsky.social"
@@ -123,6 +191,10 @@
   "did:plc:iigfpfnauypoltmbsy6ezhgg": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "drumsgard.bsky.social"
+  },
+  "did:plc:isdtbthbxlktyvfipsgejr32": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "slem.bsky.social"
   },
   "did:plc:j26op62b6ugspp3lb2iw4hv5": {
    "forst": "2026-11-27T10:29:42Z",
@@ -136,6 +208,10 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "tmcoque.bsky.social"
   },
+  "did:plc:ko37ecamkiv6cn6k47hpssmk": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "chrissp11.bsky.social"
+  },
   "did:plc:kxzwyehxnpdzbm3ta3rgea2a": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "allseerx.bsky.social"
@@ -148,6 +224,10 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "dagatorp.bsky.social"
   },
+  "did:plc:mia7lekyi4u3zt7mvrzfyhji": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "bthune.bsky.social"
+  },
   "did:plc:mvfwck66li2o6bcbnfjr5v2z": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "espenius.bsky.social"
@@ -156,6 +236,10 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "kongmathias.bsky.social"
   },
+  "did:plc:ncx7ujss2fgjkb7qbouagp5u": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "mariannelakris.bsky.social"
+  },
   "did:plc:nopmoc4uaciejggbjgpvwucj": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "dmovies.bsky.social"
@@ -163,6 +247,10 @@
   "did:plc:nr3h6odrvqpi4v6nnpgsup22": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "muskolini.bsky.social"
+  },
+  "did:plc:ocriw6i5v6j4fszfygd3wtae": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "uansetsaa.bsky.social"
   },
   "did:plc:odgirs5h3yq7iok4wo6r75vc": {
    "forst": "2026-11-27T10:29:42Z",
@@ -188,6 +276,10 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "hognebp.bsky.social"
   },
+  "did:plc:qii4wi3tsy2hrg5oawm3l2hu": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "frutralle.bsky.social"
+  },
   "did:plc:qk2sulvcf54wukrui57umthh": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "karleldarevang.bsky.social"
@@ -212,6 +304,14 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "cerasus13.bsky.social"
   },
+  "did:plc:rxsth5bk5fjdrw5isozi6wry": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "ragz.eurosky.social"
+  },
+  "did:plc:sd4ovjvvn4p5u4gebv7mib2p": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "lorengrillen.bsky.social"
+  },
   "did:plc:sjqok5raomcrtcl3xx5euld6": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "kjellron.bsky.social"
@@ -224,6 +324,10 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "treningkosthold.bsky.social"
   },
+  "did:plc:u3onhtfmfzmluq3326ebve6r": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "kristinerosland.bsky.social"
+  },
   "did:plc:ubi2vwd5uzsdv47gy5s57jbs": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "usasportshub.bsky.social"
@@ -232,6 +336,14 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "gorgeforeman8.bsky.social"
   },
+  "did:plc:urif3l3qqf36rsvy4k6pvrzf": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "neverfjord.bsky.social"
+  },
+  "did:plc:uzvr7xttxsyvz7puna43i2xd": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "lailamathisen.bsky.social"
+  },
   "did:plc:v4nrkhttxdfibv4lzwhytwnt": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "vanebo.bsky.social"
@@ -239,6 +351,14 @@
   "did:plc:v5ii3ff2qeyiw77gclwuxofb": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "esgya.bsky.social"
+  },
+  "did:plc:vaduuvfdsgevzly74l7xj3ls": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "tomtomho.bsky.social"
+  },
+  "did:plc:vdamfymh2vdn5d73rocr2ovx": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "olepetter.bsky.social"
   },
   "did:plc:vrulkmw4kvpn77qns3jdeo6v": {
    "forst": "2026-11-27T10:29:42Z",
@@ -256,13 +376,37 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "nih-sport-sciences.bsky.social"
   },
+  "did:plc:witpcryt3y5u4zzoaluctw7j": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "ulmebrann.bsky.social"
+  },
+  "did:plc:wjnotoeqynrnqkybod3stgp6": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "jorunnoyna.bsky.social"
+  },
+  "did:plc:wl5zwdwkg4kqg25gtxbepfh4": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "load-dependent.eurosky.social"
+  },
   "did:plc:x2biel4vuqlbnkbxe6t5yu2x": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "ellingvag.bsky.social"
   },
+  "did:plc:xk3e3jspyhmuxawxwpgmzqg3": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "kriloseth.bsky.social"
+  },
   "did:plc:y3u3oqbekckyx3mljhqtxdcf": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "myrstad.bsky.social"
+  },
+  "did:plc:ydweigxzlxnbuaxktycgyxbg": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "beanis.eu"
+  },
+  "did:plc:ylneo2t5l3lug7wxniaojdlt": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "illustriousbird.bsky.social"
   },
   "did:plc:yuu577uyi4ybau2hprpxx3fh": {
    "forst": "2026-11-27T10:29:42Z",
@@ -322,9 +466,17 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "atlefren@snabelen.no"
   },
+  "109261380609064630": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "Mikal@snabelen.no"
+  },
   "109278943707423933": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "tanketom@tutoteket.no"
+  },
+  "109291908931349682": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "jbenjamint@mastodon.scot"
   },
   "109296767988735964": {
    "forst": "2026-11-27T10:29:42Z",
@@ -362,9 +514,17 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "forteller@tutoteket.no"
   },
+  "109966157160265405": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "sab@hostux.social"
+  },
   "110231435603015479": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "francis@babb.no"
+  },
+  "110611822595756675": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "mortenfrisch@sciences.social"
   },
   "110644741969679423": {
    "forst": "2026-11-27T10:29:42Z",
@@ -398,6 +558,10 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "sotolf@alpha.polymaths.social"
   },
+  "111201340529613255": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "TorgeirS@fribygda.no"
+  },
   "111556802832771800": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "balterwenjamin42"
@@ -406,6 +570,10 @@
    "forst": "2026-11-27T10:29:42Z",
    "navn": "Luuni@snabelen.no"
   },
+  "112219382468111052": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "green@expressional.social"
+  },
   "112356356675633922": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "fiskelandslaget@vivaldi.net"
@@ -413,6 +581,10 @@
   "112798234988126692": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "ellentm@snabelen.no"
+  },
+  "113482033768333616": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "Syphilia@snabelen.no"
   },
   "113647643858416032": {
    "forst": "2026-11-27T10:29:42Z",
@@ -429,6 +601,14 @@
   "114899005165959483": {
    "forst": "2026-11-27T10:29:42Z",
    "navn": "agathos@babb.no"
+  },
+  "115118273905049876": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "presidiet@gts.gestalt.noho.st"
+  },
+  "116035963797852564": {
+   "forst": "2026-12-16T01:09:21Z",
+   "navn": "HolosDiscover@discover.holos.social"
   },
   "116744693158263600": {
    "forst": "2026-11-27T10:29:42Z",
