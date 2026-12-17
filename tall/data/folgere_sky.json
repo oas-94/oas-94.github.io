@@ -33,6 +33,7 @@
    "navn": "rosendahlke.bsky.social"
   },
   "did:plc:3cvkcdicswlle62pvhemmsqc": {
+   "borte": "2026-12-17T21:12:11Z",
    "forst": "2026-11-27T10:29:42Z",
    "navn": "oispammy.bsky.social"
   },
@@ -135,6 +136,10 @@
   "did:plc:6ftcf5oqffu5xuvri2e2vjpm": {
    "forst": "2026-12-16T21:43:12Z",
    "navn": "filmloftet.bsky.social"
+  },
+  "did:plc:6qqgmbctqazfwqwjyr2bcrp2": {
+   "forst": "2026-12-17T21:12:11Z",
+   "navn": "tromsojonas.bsky.social"
   },
   "did:plc:6xhh5nqsvjkzgfco4eqrjmme": {
    "forst": "2026-12-16T01:09:21Z",
@@ -547,6 +552,10 @@
   "did:plc:lrpgwao5kegv7jrkyiuhfq26": {
    "forst": "2026-12-16T12:22:10Z",
    "navn": "ornthoron.bsky.social"
+  },
+  "did:plc:lug3kmucs66dkelofaqelow4": {
+   "forst": "2026-12-17T21:12:11Z",
+   "navn": "johannessorbo.bsky.social"
   },
   "did:plc:lwucs6bl3ilor4wjecm4k5ks": {
    "forst": "2026-11-27T10:29:42Z",
