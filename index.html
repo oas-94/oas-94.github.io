@@ -97,7 +97,7 @@
 
     <ul class="actions">
       <li><button class="trigger" aria-expanded="false" aria-controls="p-forsk">Forskning</button></li>
-      <li><button class="trigger" aria-expanded="false" aria-controls="p-tekst">Tekster</button></li>
+      <li><button class="trigger" aria-expanded="false" aria-controls="p-tekst">Debatt</button></li>
       <li><button class="trigger" aria-expanded="false" aria-controls="p-media">Intervjuer</button></li>
     </ul>
 
@@ -216,7 +216,7 @@
       <p style="margin-top:2em">Fullstendig liste i <a href="https://nva.sikt.no/research-profile/1423285" target="_blank" rel="noopener noreferrer">NVA</a>.</p>
     </section>
 
-    <!-- ============ TEKSTER ============
+    <!-- ============ DEBATT ============
          Ligger teksten her: <button class="lenke" data-tekst="id-en">
          Står den et annet sted:  <a href="https://..." target="_blank" rel="noopener noreferrer"> -->
     <section class="panel" id="p-tekst" hidden>
@@ -230,11 +230,11 @@
 
       <div class="pub">
         <p class="t">2022. <a href="https://sosiologen.no/debatt/eggehvite-og-eggeplomme/" target="_blank" rel="noopener noreferrer">Eggehvite og eggeplomme</a></p>
-        <p class="m">Sosiologen, innlegg. <a class="lenke" href="/tekster/eggehvite-og-eggeplomme.html">Les her</a></p>
+        <p class="m">Sosiologen, innlegg. <a class="lenke" href="/debatt/eggehvite-og-eggeplomme.html">Les her</a></p>
       </div>
       <div class="pub">
         <p class="t">2022. <a href="https://sosiologen.no/debatt/den-teorilose-sosiologien/" target="_blank" rel="noopener noreferrer">Den teoriløse sosiologien</a></p>
-        <p class="m">Sosiologen, kronikk. <a class="lenke" href="/tekster/teorilose-sosiologien.html">Les her</a></p>
+        <p class="m">Sosiologen, kronikk. <a class="lenke" href="/debatt/teorilose-sosiologien.html">Les her</a></p>
       </div>
     </section>
 
@@ -264,7 +264,7 @@
   </div><!-- /forside -->
 
   <!-- ============ LESEREN ============
-       Tom beholder. Innholdet hentes fra filene i tekster/
+       Tom beholder. Innholdet hentes fra filene i debatt/
        når man klikker, slik at hver tekst har sin egen adresse. -->
   <div class="reader" id="reader">
     <button class="tilbake" id="tilbake">&#8592; Tilbake</button>
@@ -336,7 +336,7 @@ items.forEach(knapp => {
    nøyaktig forsidens høyde. Når den er fremme, fjernes forsiden og
    forskyvningen i samme øyeblikk, så teksten blir stående der den er.
 
-   Teksten hentes fra sin egen fil i tekster/, slik at hver tekst har
+   Teksten hentes fra sin egen fil i debatt/, slik at hver tekst har
    en ekte adresse som Google kan indeksere for seg. Feiler hentingen,
    for eksempel hvis siden åpnes som en løs fil uten server, følges
    lenken på vanlig måte i stedet. */

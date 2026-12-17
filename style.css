@@ -252,7 +252,7 @@ hr{ border:0; border-top:1px solid var(--strek); margin:0 0 2.6em }
   *{ animation:none !important; transition:none !important }
 }
 
-/* ---- Enkelttekstsider (tekster/*.html) ---- */
+/* ---- Enkelttekstsider (debatt/*.html) ---- */
 .stage.enkelttekst{
   padding-top:3rem;
   text-align:left;
