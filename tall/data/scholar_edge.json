@@ -1,16 +1,22 @@
 {
- "h_indeks": 4,
- "h_indeks_5aar": 4,
- "i10_indeks": 2,
- "i10_indeks_5aar": 2,
+ "h_indeks": 5,
+ "h_indeks_5aar": 5,
+ "i10_indeks": 3,
+ "i10_indeks_5aar": 3,
  "per_aar": {
-  "2022": 3,
-  "2023": 5,
-  "2024": 13,
-  "2025": 21,
-  "2026": 34
+  "2021": 1,
+  "2022": 11,
+  "2023": 18,
+  "2024": 30,
+  "2025": 28,
+  "2026": 47
  },
  "publikasjoner": [
+  {
+   "aar": 2023,
+   "siteringer": 57,
+   "tittel": "Spørsmål til Skole-Norge: Analyser og resultater fra Utdanningsdirektoratets spørreundersøkelse til skoler og skoleeiere våren 2023"
+  },
   {
    "aar": 2023,
    "siteringer": 29,
@@ -52,6 +58,11 @@
    "tittel": "Deltakerundersøkelsen for den nasjonale rektorutdanningen 2022. Resultater fra en spørreundersøkelse til deltakere på rektorutdanningen"
   },
   {
+   "aar": 2025,
+   "siteringer": 2,
+   "tittel": "TALIS Starting Strong Survey 2024: Hovedfunn fra den internasjonale rapporten"
+  },
+  {
    "aar": 2023,
    "siteringer": 2,
    "tittel": "Deltakerundersøkelsen for yrkesfaglærere 2023: Resultater fra en spørreundersøkelse til deltakere på videreutdanningstilbud i strategien Yrkesfaglærerløftet"
@@ -64,22 +75,12 @@
   {
    "aar": 2025,
    "siteringer": 0,
-   "tittel": "TALIS Starting Strong Survey 2024 Hovedfunn fra den internasjonale rapporten"
-  },
-  {
-   "aar": 2025,
-   "siteringer": 0,
    "tittel": "Spørsmål til Skole-Norge. Analyser og resultater fra Utdanningsdirektoratets spørreundersøkelse til skoler og skoleeiere høsten 2024"
   },
   {
    "aar": 2025,
    "siteringer": 0,
    "tittel": "Når skolen blir utrygg for de voksne. En studie av vold og trusler mot ansatte i skolen"
-  },
-  {
-   "aar": 2024,
-   "siteringer": 0,
-   "tittel": "Transition to Apprenticeship: An Evaluation of Vocational Education Reform"
   },
   {
    "aar": 2024,
@@ -105,16 +106,6 @@
    "aar": 2023,
    "siteringer": 0,
    "tittel": "Deltakerundersøkelsen for barnehage- og skoleledere 2023: Resultater fra en spørreundersøkelse til deltakerne i den modulbaserte videreutdanningen for ledere i 2022–2023"
-  },
-  {
-   "aar": 2023,
-   "siteringer": 0,
-   "tittel": "Utvikling av pedagogisk praksis? Oppfølgingsundersøkelse halvannet år etter gjennomført videreutdanning blant barnehagelærere, lærere og yrkesfaglærere"
-  },
-  {
-   "aar": 2023,
-   "siteringer": 0,
-   "tittel": "Spørsmål til Skole-Norge: Analyser og resultater fra Utdanningsdirektoratets spørreundersøkelse til skoler og skoleeiere våren 2023"
   },
   {
    "aar": 2023,
@@ -152,7 +143,7 @@
    "tittel": "Hvordan kan Synkende Fruktbarhet Forstås ut fra Generell Sosiologisk Teori?"
   }
  ],
- "siteringer": 78,
- "siteringer_5aar": 77,
- "tid": "2026-12-17T14:03:13Z"
+ "siteringer": 137,
+ "siteringer_5aar": 136,
+ "tid": "2026-12-17T17:08:13Z"
 }
