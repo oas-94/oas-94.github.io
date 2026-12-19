@@ -7,9 +7,9 @@
   "2021": 1,
   "2022": 11,
   "2023": 18,
-  "2024": 30,
+  "2024": 31,
   "2025": 28,
-  "2026": 47
+  "2026": 48
  },
  "publikasjoner": [
   {
@@ -68,6 +68,11 @@
    "tittel": "Deltakerundersøkelsen for yrkesfaglærere 2023: Resultater fra en spørreundersøkelse til deltakere på videreutdanningstilbud i strategien Yrkesfaglærerløftet"
   },
   {
+   "aar": 2023,
+   "siteringer": 2,
+   "tittel": "Deltakerundersøkelsen for barnehagelærere 2023. Resultater fra spørreundersøkelser til deltakere på videreutdanningstilbud"
+  },
+  {
    "aar": 2022,
    "siteringer": 2,
    "tittel": "Deltakerundersøkelsen for yrkesfaglærere 2022: Resultater fra spørreundersøkelser til deltakere på videreutdanningstilbud"
@@ -113,11 +118,6 @@
    "tittel": "Utvikling av pedagogisk praksis? Oppfølgingsundersøkelse halvannet år etter gjennomført videreutdanning blant barnehagelærere, lærere og yrkesfaglærere"
   },
   {
-   "aar": 2023,
-   "siteringer": 0,
-   "tittel": "Deltakerundersøkelsen for barnehagelærere 2023. Resultater fra spørreundersøkelser til deltakere på videreutdanningstilbud"
-  },
-  {
    "aar": 2022,
    "siteringer": 0,
    "tittel": "Deltakerundersøkelsen for barnehagelærere 2022: Resultater fra spørreundersøkelser til deltakere på videreutdanningstilbud"
@@ -143,7 +143,7 @@
    "tittel": "Hvordan kan Synkende Fruktbarhet Forstås ut fra Generell Sosiologisk Teori?"
   }
  ],
- "siteringer": 137,
- "siteringer_5aar": 136,
- "tid": "2026-12-18T16:13:54Z"
+ "siteringer": 139,
+ "siteringer_5aar": 138,
+ "tid": "2026-12-19T09:14:10Z"
 }
