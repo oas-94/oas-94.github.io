@@ -56,6 +56,7 @@ article h1 + .kilde { margin-top: 18px; }
 .lese .ingress { margin: 32px 0 24px; font-size: 21px; line-height: 1.55; font-weight: 700; }
 .lese .brodtekst p { margin: 0; font-size: 20px; line-height: 1.6; }
 .lese .brodtekst p + p { text-indent: 1.5em; }
+.lese .brodtekst p.hilsen { margin-top: 1.6em; text-indent: 0; }
 .lese .brodtekst h2 { margin: 32px 0 6px; font-size: 20px; }
 .lese .fot { margin-top: 48px; font-size: 17px; line-height: 1.55; color: #333; }
 .lese .fot p + p { margin-top: 20px; }
