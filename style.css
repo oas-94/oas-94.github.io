@@ -62,7 +62,14 @@ article h1 + .kilde { margin-top: 18px; }
 .lese .fot p + p { margin-top: 20px; }
 .lese .fot a { color: #000; }
 
+/* Touch screens: larger tap areas without changing the layout */
+@media (pointer: coarse) {
+  .lenker a, .innhold a, .tilbake a { padding: 6px 0; }
+  .lenker { line-height: 2.1; }
+}
+
 @media (max-width: 520px) {
+  .lese .brodtekst, .rapport .sammendrag { -webkit-hyphens: auto; hyphens: auto; }
   body { padding: 24px 18px 48px; }
   .forside h1, article h1, .lese h1 { margin-top: 40px; font-size: 26px; }
   .lese .brodtekst p { font-size: 18px; }
