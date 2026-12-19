@@ -2,6 +2,17 @@
  "bluesky": [
   {
    "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n52bcx7ccs2c",
+   "kommentarer": 1,
+   "likes": 6,
+   "sitater": 0,
+   "svar": false,
+   "tekst": "Jeg har hatt for mye å gjøre de siste dagene (jobb), men nå kan jeg endelig annonsere at Bluesky vant!🥳🥂Mastodon kom på andre plass. Jeg har opprettet en bro slik at folk derfra kan følge meg. X og Threads hadde ingen sjanse!\n\nTusen takk for alle delinger. Gleder meg til fremti",
+   "tid": "2026-12-19T19:42:06.622Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n52bcx7ccs2c"
+  },
+  {
+   "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4utdfc5gs2d",
    "kommentarer": 0,
    "likes": 0,
@@ -169,7 +180,7 @@
    "delinger": 7,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4s2anikk22b",
    "kommentarer": 4,
-   "likes": 32,
+   "likes": 33,
    "sitater": 0,
    "svar": false,
    "tekst": "Jeg savnet et sted å finne norske samfunnsforskere, så jeg laget dette. 47 aktive forskere, institutter og fagmiljøer innen samfunnsfag, utdanning, jus og økonomi.\n\nHvem mangler?\n\nbsky.app/starter-pack...",
@@ -819,7 +830,7 @@
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4pt3bglms23",
    "kommentarer": 11,
    "likes": 154,
-   "sitater": 2,
+   "sitater": 3,
    "svar": false,
    "tekst": "Dette er en konkurranse. Jeg poster samme post på Bluesky, X, Threads og Mastodon. Den som får flest reaksjoner vinner.\n\nJeg blir værende på den kontoen som vinner og dropper de andre.",
    "tid": "2026-12-15T16:00:39.144Z",
@@ -1424,7 +1435,7 @@
    "tekst": "Temaet er alvorlig, men jeg skal ikke late som det ikke er stas å få antatt egen kronikk i Aftenposten. Også i papiravisa da!\n\nDe to hovedpoengene mine i teksten er:\n\n🏥 Vold og trusler i skolen bør først og fremst forstås som et helsespørsmål, der skolene mangler tilstrekkelig h",
    "tid": "2026-12-13T10:53:23.558Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537832036120580096/",
-   "visninger": 761
+   "visninger": 764
   },
   {
    "delinger": 0,

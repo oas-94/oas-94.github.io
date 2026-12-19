@@ -2,7 +2,7 @@
  "bluesky": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-19T18:28:12Z"
+  "sist_ok": "2026-12-19T22:20:42Z"
  },
  "facebook": {
   "melding": "Facebook er satt på pause (Instagram-kontoen ble sperret)",
@@ -12,27 +12,27 @@
  "instagram": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-19T18:28:12Z"
+  "sist_ok": "2026-12-19T22:20:42Z"
  },
  "linkedin": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-19T18:28:12Z"
+  "sist_ok": "2026-12-19T22:20:42Z"
  },
  "mastodon": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-19T18:28:12Z"
+  "sist_ok": "2026-12-19T22:20:42Z"
  },
  "researchgate": {
-  "melding": "",
-  "ok": true,
+  "melding": "www.researchgate.net svarte 429",
+  "ok": false,
   "sist_ok": "2026-12-19T18:28:12Z"
  },
  "scholar": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-19T18:28:12Z"
+  "sist_ok": "2026-12-19T22:20:42Z"
  },
  "tiktok": {
   "melding": "fikk en annen profil",
@@ -42,6 +42,6 @@
  "x": {
   "melding": "",
   "ok": true,
-  "sist_ok": "2026-12-19T18:28:12Z"
+  "sist_ok": "2026-12-19T22:20:42Z"
  }
 }
