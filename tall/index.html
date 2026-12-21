@@ -208,7 +208,7 @@ label.valg{font-size:12.5px;color:var(--gra);margin-left:8px;display:inline-flex
 const P = {
   linkedin:  { navn: "LinkedIn",  farge: "#257de0", hoved: "folgere", enhet: "følgere", andre: [["kontakter", "kontakter"], ["profilvisninger", "profilvisninger"], ["sok", "søketreff"]], kilde: "Edge-utvidelsen, med innloggingen", ofte: "én gang i døgnet",
     rek: "Rekonstruert fra datoen hver nåværende kontakt ble knyttet. Kontakter følger deg automatisk, så kurven er et minimum: kontakter som er fjernet og følgere som ikke er kontakter, er ikke med.", lenke: "https://www.linkedin.com/in/orjansamuelsen/" },
-  facebook:  { navn: "Facebook",  farge: "#6a4ce2", hoved: "folgere", enhet: "følgere", andre: [["venner", "venner"], ["folger", "følger selv"]], kilde: "Følgere: den offentlige profilen, uten innlogging. Venner: Metas API (appen Mine tall venner)", ofte: "én gang i døgnet",
+  facebook:  { navn: "Facebook",  farge: "#6a4ce2", hoved: "folgere", enhet: "følgere", andre: [["folger", "følger selv"]], kilde: "Den offentlige profilen, uten innlogging", ofte: "én gang i døgnet",
     rek: "Rekonstruert fra datoen hver nåværende venn ble venn (dataeksport). Venner som er fjernet, er ikke med, så kurven er et minimum.", lenke: "https://www.facebook.com/orjan.arnevig.samuelsen" },
   instagram: { navn: "Instagram", farge: "#ee7fac", hoved: "folgere", enhet: "følgere", andre: [["profilbesok_28d", "profilbesøk 28 d"], ["rekkevidde_28d", "nådd 28 d"], ["visninger_28d", "visninger 28 d"], ["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Metas API (appen Mine tall)", ofte: "hver tredje time", lenke: "https://www.instagram.com/orjanasamuelsen/", lys: true },
   x:         { navn: "X",         farge: "#f47230", hoved: "folgere", enhet: "følgere", andre: [["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Edge-utvidelsen, med innloggingen", ofte: "hver tredje time", lenke: "https://x.com/orjansamuelsen", lys: true },
@@ -727,7 +727,7 @@ function visKilder() {
       <td class="tekst">${c.kilde}${rek ? " + rekonstruert historikk" : ""}</td><td class="tekst">${c.ofte || ""}</td><td class="tekst ${st.varsel ? "feil" : ""}">${esc(st.tekst)}</td>
       <td>${nf.format(s.length - rek)}${rek ? ` <span class="liten">+ ${rek}</span>` : ""}</td><td>${s.length ? datoAar.format(new Date(s[0].t)) : "–"}</td></tr>`;
   }
-  h += `</tbody></table><div class="merknad">Alt unntatt skyjobben for Bluesky kjører fra en utvidelse i Edge på PC-en, og bare når PC-en er på. LinkedIn, X og ResearchGate leses med innloggingen som allerede er i Edge. Facebook-følgere leses fra den offentlige profilen uten innlogging, Facebook-venner og Instagram fra Metas API. Kolonnen «Leses» viser hvor ofte. Et tall lagres når det har endret seg; uendrede tall lagres høyst hver sjette time. Et tall som faller til null, og en enkeltmåling som avviker kraftig fra begge naboene, tas ut som lesefeil.</div>`;
+  h += `</tbody></table><div class="merknad">Alt unntatt skyjobben for Bluesky kjører fra en utvidelse i Edge på PC-en, og bare når PC-en er på. LinkedIn, X og ResearchGate leses med innloggingen som allerede er i Edge. Facebook leses fra den offentlige profilen uten innlogging, Instagram fra Metas API. Kolonnen «Leses» viser hvor ofte. Et tall lagres når det har endret seg; uendrede tall lagres høyst hver sjette time. Et tall som faller til null, og en enkeltmåling som avviker kraftig fra begge naboene, tas ut som lesefeil.</div>`;
   document.getElementById("kilder").innerHTML = h;
 }
 
