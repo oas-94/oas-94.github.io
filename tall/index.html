@@ -208,16 +208,15 @@ label.valg{font-size:12.5px;color:var(--gra);margin-left:8px;display:inline-flex
 const P = {
   linkedin:  { navn: "LinkedIn",  farge: "#257de0", hoved: "folgere", enhet: "følgere", andre: [["kontakter", "kontakter"], ["profilvisninger", "profilvisninger"], ["sok", "søketreff"]], kilde: "Edge-utvidelsen",
     rek: "Rekonstruert fra datoen hver nåværende kontakt ble knyttet. Kontakter følger deg automatisk, så kurven er et minimum: kontakter som er fjernet og følgere som ikke er kontakter, er ikke med.", lenke: "https://www.linkedin.com/in/orjansamuelsen/" },
-  facebook:  { navn: "Facebook",  farge: "#6a4ce2", hoved: "venner", enhet: "venner", andre: [["folgere", "følgere"]], kilde: "Edge-utvidelsen",
-    rek: "Rekonstruert fra datoen hver nåværende venn ble venn (dataeksport). Venner som er fjernet, er ikke med, så kurven er et minimum.", lenke: "https://www.facebook.com/" },
+  facebook:  { navn: "Facebook",  farge: "#6a4ce2", hoved: "folgere", enhet: "følgere", andre: [["venner", "venner"]], kilde: "Edge-utvidelsen",
+    rek: "Rekonstruert fra datoen hver nåværende venn ble venn (dataeksport). Venner som er fjernet, er ikke med, så kurven er et minimum.", lenke: "https://www.facebook.com/orjan.arnevig.samuelsen" },
   instagram: { navn: "Instagram", farge: "#ee7fac", hoved: "folgere", enhet: "følgere", andre: [["profilbesok_28d", "profilbesøk 28 d"], ["rekkevidde_28d", "nådd 28 d"], ["visninger_28d", "visninger 28 d"], ["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Metas API (appen Mine tall)", lenke: "https://www.instagram.com/orjanasamuelsen/", lys: true },
   x:         { navn: "X",         farge: "#f47230", hoved: "folgere", enhet: "følgere", andre: [["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Edge-utvidelsen", lenke: "https://x.com/orjansamuelsen", lys: true },
-  tiktok:    { navn: "TikTok",    farge: "#191919", hoved: "folgere", enhet: "følgere", andre: [["likes", "likes"], ["videoer", "videoer"], ["folger", "følger selv"]], kilde: "Edge-utvidelsen", lenke: "https://www.tiktok.com/@samueelsen" },
-  bluesky:   { navn: "Bluesky",   farge: "#00b894", hoved: "folgere_aktive", enhet: "aktive følgere", andre: [["folgere", "i profilen"], ["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Åpent API, fra Edge og skyen", lenke: "https://bsky.app/profile/orjansamuelsen.no", lys: true },
+  bluesky:   { navn: "Bluesky",   farge: "#00b894", hoved: "folgere", enhet: "følgere", andre: [["folgere_aktive", "aktive kontoer"], ["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Åpent API, fra Edge og skyen", lenke: "https://bsky.app/profile/orjansamuelsen.no", lys: true },
   researchgate: { navn: "ResearchGate", farge: "#ec4647", hoved: "folgere", enhet: "følgere", andre: [["lesninger", "lesninger"], ["siteringer", "siteringer"], ["folger", "følger selv"]], kilde: "Edge-utvidelsen", lenke: "https://www.researchgate.net/profile/Orjan-Samuelsen-2", ikkePublikum: true },
   scholar:   { navn: "Scholar",   farge: "#008a17", hoved: "siteringer", enhet: "siteringer", rek: "Bakover: siteringene per år slik Scholar viser dem, lagt sammen ved hvert årsskifte.", andre: [["h_indeks", "h-indeks"], ["i10_indeks", "i10"], ["publikasjoner", "publikasjoner"]], kilde: "Edge-utvidelsen (Google sperrer skyen)", lenke: "https://scholar.google.com/citations?user=1qEn9ZQAAAAJ", ikkePublikum: true },
 };
-const REKKEFOLGE = ["linkedin", "facebook", "instagram", "x", "tiktok", "bluesky", "researchgate", "scholar"];
+const REKKEFOLGE = ["linkedin", "facebook", "instagram", "x", "bluesky", "researchgate", "scholar"];
 const PERIODER = [["7 d", 7], ["30 d", 30], ["90 d", 90], ["1 år", 365], ["Alt", null]];
 const DAG = 864e5;
 const NAA = Date.now();
