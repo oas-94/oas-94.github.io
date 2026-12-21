@@ -206,15 +206,15 @@ label.valg{font-size:12.5px;color:var(--gra);margin-left:8px;display:inline-flex
 "use strict";
 // ---------- Oppsett ----------
 const P = {
-  linkedin:  { navn: "LinkedIn",  farge: "#257de0", hoved: "folgere", enhet: "følgere", andre: [["kontakter", "kontakter"], ["profilvisninger", "profilvisninger"], ["sok", "søketreff"]], kilde: "Edge-utvidelsen",
+  linkedin:  { navn: "LinkedIn",  farge: "#257de0", hoved: "folgere", enhet: "følgere", andre: [["kontakter", "kontakter"], ["profilvisninger", "profilvisninger"], ["sok", "søketreff"]], kilde: "Edge-utvidelsen, med innloggingen", ofte: "én gang i døgnet",
     rek: "Rekonstruert fra datoen hver nåværende kontakt ble knyttet. Kontakter følger deg automatisk, så kurven er et minimum: kontakter som er fjernet og følgere som ikke er kontakter, er ikke med.", lenke: "https://www.linkedin.com/in/orjansamuelsen/" },
-  facebook:  { navn: "Facebook",  farge: "#6a4ce2", hoved: "folgere", enhet: "følgere", andre: [["venner", "venner"]], kilde: "Edge-utvidelsen",
+  facebook:  { navn: "Facebook",  farge: "#6a4ce2", hoved: "folgere", enhet: "følgere", andre: [["venner", "venner"], ["folger", "følger selv"]], kilde: "Følgere: den offentlige profilen, uten innlogging. Venner: Metas API (appen Mine tall venner)", ofte: "én gang i døgnet",
     rek: "Rekonstruert fra datoen hver nåværende venn ble venn (dataeksport). Venner som er fjernet, er ikke med, så kurven er et minimum.", lenke: "https://www.facebook.com/orjan.arnevig.samuelsen" },
-  instagram: { navn: "Instagram", farge: "#ee7fac", hoved: "folgere", enhet: "følgere", andre: [["profilbesok_28d", "profilbesøk 28 d"], ["rekkevidde_28d", "nådd 28 d"], ["visninger_28d", "visninger 28 d"], ["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Metas API (appen Mine tall)", lenke: "https://www.instagram.com/orjanasamuelsen/", lys: true },
-  x:         { navn: "X",         farge: "#f47230", hoved: "folgere", enhet: "følgere", andre: [["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Edge-utvidelsen", lenke: "https://x.com/orjansamuelsen", lys: true },
-  bluesky:   { navn: "Bluesky",   farge: "#00b894", hoved: "folgere", enhet: "følgere", andre: [["folgere_aktive", "aktive kontoer"], ["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Åpent API, fra Edge og skyen", lenke: "https://bsky.app/profile/orjansamuelsen.no", lys: true },
-  researchgate: { navn: "ResearchGate", farge: "#ec4647", hoved: "folgere", enhet: "følgere", andre: [["lesninger", "lesninger"], ["siteringer", "siteringer"], ["folger", "følger selv"]], kilde: "Edge-utvidelsen", lenke: "https://www.researchgate.net/profile/Orjan-Samuelsen-2", ikkePublikum: true },
-  scholar:   { navn: "Scholar",   farge: "#008a17", hoved: "siteringer", enhet: "siteringer", rek: "Bakover: siteringene per år slik Scholar viser dem, lagt sammen ved hvert årsskifte.", andre: [["h_indeks", "h-indeks"], ["i10_indeks", "i10"], ["publikasjoner", "publikasjoner"]], kilde: "Edge-utvidelsen (Google sperrer skyen)", lenke: "https://scholar.google.com/citations?user=1qEn9ZQAAAAJ", ikkePublikum: true },
+  instagram: { navn: "Instagram", farge: "#ee7fac", hoved: "folgere", enhet: "følgere", andre: [["profilbesok_28d", "profilbesøk 28 d"], ["rekkevidde_28d", "nådd 28 d"], ["visninger_28d", "visninger 28 d"], ["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Metas API (appen Mine tall)", ofte: "hver tredje time", lenke: "https://www.instagram.com/orjanasamuelsen/", lys: true },
+  x:         { navn: "X",         farge: "#f47230", hoved: "folgere", enhet: "følgere", andre: [["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Edge-utvidelsen, med innloggingen", ofte: "hver tredje time", lenke: "https://x.com/orjansamuelsen", lys: true },
+  bluesky:   { navn: "Bluesky",   farge: "#00b894", hoved: "folgere", enhet: "følgere", andre: [["folgere_aktive", "aktive kontoer"], ["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Åpent API, fra Edge og skyen", ofte: "hver tredje time fra Edge, og hver time i skyen når GitHub kjører jobben", lenke: "https://bsky.app/profile/orjansamuelsen.no", lys: true },
+  researchgate: { navn: "ResearchGate", farge: "#ec4647", hoved: "folgere", enhet: "følgere", andre: [["lesninger", "lesninger"], ["siteringer", "siteringer"], ["folger", "følger selv"]], kilde: "Edge-utvidelsen, med innloggingen", ofte: "hver tredje time", lenke: "https://www.researchgate.net/profile/Orjan-Samuelsen-2", ikkePublikum: true },
+  scholar:   { navn: "Scholar",   farge: "#008a17", hoved: "siteringer", enhet: "siteringer", rek: "Bakover: siteringene per år slik Scholar viser dem, lagt sammen ved hvert årsskifte.", andre: [["h_indeks", "h-indeks"], ["i10_indeks", "i10"], ["publikasjoner", "publikasjoner"]], kilde: "Edge-utvidelsen, offentlig profil (Google sperrer skyen)", ofte: "hver tredje time", lenke: "https://scholar.google.com/citations?user=1qEn9ZQAAAAJ", ikkePublikum: true },
 };
 const REKKEFOLGE = ["linkedin", "facebook", "instagram", "x", "bluesky", "researchgate", "scholar"];
 const PERIODER = [["7 d", 7], ["30 d", 30], ["90 d", 90], ["1 år", 365], ["Alt", null]];
@@ -255,6 +255,14 @@ function rens(punkter) {
     const enige = Math.abs(a - b) <= Math.max(2, 0.1 * Math.max(a, 1));
     return !(avvik(a) && avvik(b) && enige);
   });
+}
+
+// Et tall som faller til null etter å ha vært over null, er en lesefeil, også når det står i flere målinger på rad
+// (X ga 0 følgere fra 29.11. til 15.12.2026). Bare tall for en tidsperiode, som «siste 28 dager», kan virkelig være null.
+function utenNuller(s, maal) {
+  if (/_28d$|^profilvisninger$|^sok$/.test(maal)) return s;
+  let sett = false;
+  return s.filter((p) => { if (p.v > 0) sett = true; return p.v > 0 || !sett; });
 }
 
 function serie(pl, maal) { return (D.serier[pl] && D.serier[pl][maal]) || []; }
@@ -711,15 +719,15 @@ function visScholar() {
 }
 
 function visKilder() {
-  let h = `<table><thead><tr><th>Plattform</th><th class="tekst">Kilde</th><th class="tekst">Status</th><th>Målinger</th><th>Første</th></tr></thead><tbody>`;
+  let h = `<table><thead><tr><th>Plattform</th><th class="tekst">Kilde</th><th class="tekst">Leses</th><th class="tekst">Status</th><th>Målinger</th><th>Første</th></tr></thead><tbody>`;
   for (const pl of REKKEFOLGE) {
     const c = P[pl], s = serie(pl, c.hoved), st = statusFor(pl);
     const rek = s.filter((p) => p.kilde === "rekonstruert").length;
     h += `<tr><td><a class="plattform" href="${c.lenke}" target="_blank" rel="noopener" style="color:inherit"><i class="prikk" style="background:${c.farge}"></i>${c.navn}</a></td>
-      <td class="tekst">${c.kilde}${rek ? " + rekonstruert historikk" : ""}</td><td class="tekst ${st.varsel ? "feil" : ""}">${esc(st.tekst)}</td>
+      <td class="tekst">${c.kilde}${rek ? " + rekonstruert historikk" : ""}</td><td class="tekst">${c.ofte || ""}</td><td class="tekst ${st.varsel ? "feil" : ""}">${esc(st.tekst)}</td>
       <td>${nf.format(s.length - rek)}${rek ? ` <span class="liten">+ ${rek}</span>` : ""}</td><td>${s.length ? datoAar.format(new Date(s[0].t)) : "–"}</td></tr>`;
   }
-  h += `</tbody></table><div class="merknad">LinkedIn, Facebook, Instagram og X leses av en utvidelse i Edge på PC-en, med innloggingen som allerede er der, hver tredje time så lenge PC-en er på. De åpne plattformene leses i skyen hver time. Et tall lagres når det har endret seg, ellers hver sjette time. En enkeltmåling som avviker kraftig fra begge naboene, tas ut som lesefeil.</div>`;
+  h += `</tbody></table><div class="merknad">Alt unntatt skyjobben for Bluesky kjører fra en utvidelse i Edge på PC-en, og bare når PC-en er på. LinkedIn, X og ResearchGate leses med innloggingen som allerede er i Edge. Facebook-følgere leses fra den offentlige profilen uten innlogging, Facebook-venner og Instagram fra Metas API. Kolonnen «Leses» viser hvor ofte. Et tall lagres når det har endret seg; uendrede tall lagres høyst hver sjette time. Et tall som faller til null, og en enkeltmåling som avviker kraftig fra begge naboene, tas ut som lesefeil.</div>`;
   document.getElementById("kilder").innerHTML = h;
 }
 
@@ -753,7 +761,7 @@ async function start() {
     const forsteEkte = s.find((p) => p.kilde !== "rekonstruert");
     const ss = forsteEkte ? s.filter((p) => p.kilde !== "rekonstruert" || p.t < forsteEkte.t) : s;
     if (forsteEkte) for (const p of ss) if (p.kilde === "rekonstruert" && p.v > forsteEkte.v) p.v = forsteEkte.v;
-    D.serier[pl][m] = rens(ss);
+    D.serier[pl][m] = rens(utenNuller(ss, m));
   }
   // Samme innlegg kan komme fra både skyen og Edge; siste kilde (Edge) vinner
   const innl = new Map();
