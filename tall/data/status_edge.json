@@ -1,7 +1,7 @@
 {
  "bluesky": {
-  "melding": "",
-  "ok": true,
+  "melding": "Failed to fetch",
+  "ok": false,
   "sist_ok": "2026-12-20T09:13:36Z"
  },
  "facebook": {
@@ -10,8 +10,8 @@
   "sist_ok": "2026-12-09T08:58:45Z"
  },
  "instagram": {
-  "melding": "",
-  "ok": true,
+  "melding": "Instagram leses bare via Metas API",
+  "ok": false,
   "sist_ok": "2026-12-20T09:13:36Z"
  },
  "linkedin": {
@@ -20,28 +20,28 @@
   "sist_ok": "2026-12-20T09:13:36Z"
  },
  "mastodon": {
-  "melding": "",
-  "ok": true,
+  "melding": "Failed to fetch",
+  "ok": false,
   "sist_ok": "2026-12-20T09:13:36Z"
  },
  "researchgate": {
-  "melding": "www.researchgate.net svarte 429",
+  "melding": "Failed to fetch",
   "ok": false,
   "sist_ok": "2026-12-19T18:28:12Z"
  },
  "scholar": {
-  "melding": "",
-  "ok": true,
+  "melding": "Failed to fetch",
+  "ok": false,
   "sist_ok": "2026-12-20T09:13:36Z"
  },
  "tiktok": {
-  "melding": "fikk en annen profil",
+  "melding": "Failed to fetch",
   "ok": false,
   "sist_ok": "2026-11-29T13:17:50Z"
  },
  "x": {
-  "melding": "",
-  "ok": true,
+  "melding": "Failed to fetch",
+  "ok": false,
   "sist_ok": "2026-12-20T09:13:36Z"
  }
 }
