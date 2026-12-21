@@ -384,3 +384,7 @@ tid,plattform,maal,verdi,kilde
 2026-12-21T07:19:12Z,mastodon,folgere,51,api
 2026-12-21T07:19:12Z,mastodon,folger,31,api
 2026-12-21T07:19:12Z,mastodon,innlegg,43,api
+2026-12-21T17:54:26Z,bluesky,folgere,294,api
+2026-12-21T17:54:26Z,bluesky,folgere_aktive,258,api
+2026-12-21T17:54:26Z,bluesky,folger,529,api
+2026-12-21T17:54:26Z,bluesky,innlegg,125,api
