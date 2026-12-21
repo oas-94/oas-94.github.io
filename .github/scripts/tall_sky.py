@@ -1,9 +1,9 @@
-"""Henter tall fra de åpne plattformene (Bluesky, Mastodon, Google Scholar).
+"""Henter tall fra de åpne plattformene (Bluesky, Google Scholar).
 
 Kjøres hver time av .github/workflows/tall.yml. Bare standardbiblioteket.
 Skriver til tall/data/:
   sky.csv              tid,plattform,maal,verdi,kilde  (legges til, aldri skrevet om)
-  innlegg_sky.json     siste tall for hvert innlegg på Bluesky og Mastodon
+  innlegg_sky.json     siste tall for hvert innlegg på Bluesky
   folgere_sky.json     hvem som følger, med første og siste gang de ble sett
   scholar_sky.json     siteringer per år og per publikasjon
 Raden legges bare til når et tall har endret seg, eller når forrige måling
@@ -15,7 +15,6 @@ from datetime import datetime, timezone
 DATA = os.path.join(os.path.dirname(__file__), "..", "..", "tall", "data")
 UA = {"User-Agent": "orjansamuelsen.no-tall/1.0 (personlig statistikk)"}
 BSKY = "did:plc:vqwoze725tzjgh2fycsc3tbr"
-MASTO_INST, MASTO_ACCT = "mastodon.social", "orjansamuelsen"
 SCHOLAR = "1qEn9ZQAAAAJ"
 HJERTESLAG = 6 * 3600
 
@@ -104,36 +103,6 @@ def bluesky():
     return maal, innlegg, folgere
 
 
-# ---------------- Mastodon ----------------
-def mastodon():
-    api = f"https://{MASTO_INST}/api/v1/"
-    a = hent(api + "accounts/lookup?acct=" + MASTO_ACCT)
-    innlegg, url = [], api + f"accounts/{a['id']}/statuses?limit=40&exclude_reblogs=true"
-    while url:
-        with apne(url) as r:
-            d = json.loads(r.read())
-            link = r.headers.get("Link", "")
-        for s in d:
-            tekst = html.unescape(re.sub(r"<[^>]+>", " ", s.get("content", ""))).strip()
-            innlegg.append({
-                "id": s["id"], "url": s["url"], "tid": s["created_at"], "tekst": re.sub(r"\s+", " ", tekst)[:280],
-                "svar": bool(s.get("in_reply_to_id")),
-                "likes": s["favourites_count"], "delinger": s["reblogs_count"], "kommentarer": s["replies_count"],
-            })
-        m = re.search(r'<([^>]+)>;\s*rel="next"', link)
-        url = m.group(1) if (m and d) else None
-    folgere, url = [], api + f"accounts/{a['id']}/followers?limit=80"
-    while url:
-        with apne(url) as r:
-            d = json.loads(r.read())
-            link = r.headers.get("Link", "")
-        folgere += [(f["id"], f["acct"]) for f in d]
-        m = re.search(r'<([^>]+)>;\s*rel="next"', link)
-        url = m.group(1) if (m and d) else None
-    maal = {"folgere": a["followers_count"], "folger": a["following_count"], "innlegg": a["statuses_count"]}
-    return maal, innlegg, folgere
-
-
 # ---------------- Google Scholar ----------------
 def les_scholar(side):
     """Leser profilsiden. Brukes også av utvidelsen (samme regler i JS)."""
@@ -200,7 +169,7 @@ def main():
     rader, feil = [], []
     innlegg = les_json("innlegg_sky.json", {})
     folg = les_json("folgere_sky.json", {})
-    for navn, fn in (("bluesky", bluesky), ("mastodon", mastodon)):
+    for navn, fn in (("bluesky", bluesky),):
         try:
             maal, inn, f = fn()
             innlegg[navn] = sorted(inn, key=lambda x: x["tid"], reverse=True)

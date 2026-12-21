@@ -185,7 +185,7 @@ label.valg{font-size:12.5px;color:var(--gra);margin-left:8px;display:inline-flex
   <div class="rull" id="innlegg"></div>
 
   <h2>Hvem kom og gikk</h2>
-  <p class="h2under">Bluesky og Mastodon viser hvem som følger. Telles fra første måling.</p>
+  <p class="h2under">Bluesky viser hvem som følger. Telles fra første måling.</p>
   <div class="to folk" id="folk"></div>
 
   <h2>Google Scholar</h2>
@@ -214,11 +214,10 @@ const P = {
   x:         { navn: "X",         farge: "#f47230", hoved: "folgere", enhet: "følgere", andre: [["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Edge-utvidelsen", lenke: "https://x.com/orjansamuelsen", lys: true },
   tiktok:    { navn: "TikTok",    farge: "#191919", hoved: "folgere", enhet: "følgere", andre: [["likes", "likes"], ["videoer", "videoer"], ["folger", "følger selv"]], kilde: "Edge-utvidelsen", lenke: "https://www.tiktok.com/@samueelsen" },
   bluesky:   { navn: "Bluesky",   farge: "#00b894", hoved: "folgere_aktive", enhet: "aktive følgere", andre: [["folgere", "i profilen"], ["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Åpent API, fra Edge og skyen", lenke: "https://bsky.app/profile/orjansamuelsen.no", lys: true },
-  mastodon:  { navn: "Mastodon",  farge: "#f2a600", hoved: "folgere", enhet: "følgere", andre: [["folger", "følger selv"], ["innlegg", "innlegg"]], kilde: "Åpent API, fra Edge og skyen", lenke: "https://mastodon.social/@orjansamuelsen", lys: true },
   researchgate: { navn: "ResearchGate", farge: "#ec4647", hoved: "folgere", enhet: "følgere", andre: [["lesninger", "lesninger"], ["siteringer", "siteringer"], ["folger", "følger selv"]], kilde: "Edge-utvidelsen", lenke: "https://www.researchgate.net/profile/Orjan-Samuelsen-2", ikkePublikum: true },
   scholar:   { navn: "Scholar",   farge: "#008a17", hoved: "siteringer", enhet: "siteringer", rek: "Bakover: siteringene per år slik Scholar viser dem, lagt sammen ved hvert årsskifte.", andre: [["h_indeks", "h-indeks"], ["i10_indeks", "i10"], ["publikasjoner", "publikasjoner"]], kilde: "Edge-utvidelsen (Google sperrer skyen)", lenke: "https://scholar.google.com/citations?user=1qEn9ZQAAAAJ", ikkePublikum: true },
 };
-const REKKEFOLGE = ["linkedin", "facebook", "instagram", "x", "tiktok", "bluesky", "mastodon", "researchgate", "scholar"];
+const REKKEFOLGE = ["linkedin", "facebook", "instagram", "x", "tiktok", "bluesky", "researchgate", "scholar"];
 const PERIODER = [["7 d", 7], ["30 d", 30], ["90 d", 90], ["1 år", 365], ["Alt", null]];
 const DAG = 864e5;
 const NAA = Date.now();
@@ -673,13 +672,13 @@ function visEngasjement() {
 function visFolk() {
   const el = document.getElementById("folk");
   let h = "";
-  for (const pl of ["bluesky", "mastodon"]) {
+  for (const pl of ["bluesky"]) {
     const reg = (D.folgere || {})[pl]; if (!reg) continue;
     const forste = Math.min(...Object.values(reg).map((r) => Date.parse(r.forst)));
     const fra = Math.max(fraTid(), forste + 1);
     const nye = Object.values(reg).filter((r) => Date.parse(r.forst) > forste && Date.parse(r.forst) >= fra).sort((a, b) => b.forst.localeCompare(a.forst));
     const borte = Object.values(reg).filter((r) => r.borte && Date.parse(r.borte) >= fra).sort((a, b) => b.borte.localeCompare(a.borte));
-    const lenke = (r) => pl === "bluesky" ? `https://bsky.app/profile/${r.navn}` : `https://mastodon.social/@${r.navn}`;
+    const lenke = (r) => `https://bsky.app/profile/${r.navn}`;
     const li = (r, t) => `<li><a href="${esc(lenke(r))}" target="_blank" rel="noopener">${esc(r.navn)}</a><span class="liten">${datoKort.format(new Date(t))}</span></li>`;
     h += `<div><b><span class="plattform"><i class="prikk" style="background:${P[pl].farge}"></i>${P[pl].navn}</span></b>
       <div class="liten">Fulgt siden ${datoAar.format(new Date(forste))}: ${nye.length} nye, ${borte.length} sluttet ${periodeNavn()}</div>

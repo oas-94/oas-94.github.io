@@ -1,6 +1,6 @@
 name: Tall fra åpne plattformer
 
-# Henter Bluesky, Mastodon og Google Scholar hver time og lagrer i tall/data.
+# Henter Bluesky og Google Scholar hver time og lagrer i tall/data.
 # Lagrer bare når noe har endret seg (eller hver sjette time), se tall_sky.py.
 on:
   schedule:
