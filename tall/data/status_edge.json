@@ -5,8 +5,8 @@
   "sist_ok": "2026-12-23T15:52:00Z"
  },
  "facebook": {
-  "melding": "",
-  "ok": true,
+  "melding": "Failed to fetch",
+  "ok": false,
   "sist_ok": "2026-12-23T09:44:30Z"
  },
  "instagram": {
@@ -15,8 +15,8 @@
   "sist_ok": "2026-12-23T15:52:00Z"
  },
  "linkedin": {
-  "melding": "",
-  "ok": true,
+  "melding": "Failed to fetch",
+  "ok": false,
   "sist_ok": "2026-12-23T09:44:30Z"
  },
  "researchgate": {
