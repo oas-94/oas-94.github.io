@@ -1,6 +1,17 @@
 {
  "bluesky": [
   {
+   "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n5e7vlfo3s2d",
+   "kommentarer": 0,
+   "likes": 1,
+   "sitater": 0,
+   "svar": false,
+   "tekst": "Finnes det et bedre tidspunkt utenom kl. 19 dagen før dagen der julebodene i hovedstaden åpenbart bør holde åpent? Ikke? Må jo være det perfekte tidspunktet for julestemning og for å tilby desperate nordmenn det siste de mangler før roen endelig kan senke seg?\n\nDet var stengt git",
+   "tid": "2026-12-23T18:43:21.679Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n5e7vlfo3s2d"
+  },
+  {
    "delinger": 1,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n52bcx7ccs2c",
    "kommentarer": 1,
@@ -829,7 +840,7 @@
    "delinger": 16,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n4pt3bglms23",
    "kommentarer": 11,
-   "likes": 154,
+   "likes": 153,
    "sitater": 3,
    "svar": false,
    "tekst": "Dette er en konkurranse. Jeg poster samme post på Bluesky, X, Threads og Mastodon. Den som får flest reaksjoner vinner.\n\nJeg blir værende på den kontoen som vinner og dropper de andre.",
@@ -1424,7 +1435,7 @@
    "tekst": "Interessant innlegg fra Kristian Øen og Sara Brøvig Østby ved NLA Høgskolen i Bergen:",
    "tid": "2026-12-14T16:59:03.829Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538286448152825856/",
-   "visninger": 512
+   "visninger": 530
   },
   {
    "delinger": 0,
@@ -1435,7 +1446,7 @@
    "tekst": "Temaet er alvorlig, men jeg skal ikke late som det ikke er stas å få antatt egen kronikk i Aftenposten. Også i papiravisa da!\n\nDe to hovedpoengene mine i teksten er:\n\n🏥 Vold og trusler i skolen bør først og fremst forstås som et helsespørsmål, der skolene mangler tilstrekkelig h",
    "tid": "2026-12-13T10:53:23.558Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537832036120580096/",
-   "visninger": 844
+   "visninger": 871
   },
   {
    "delinger": 0,
@@ -1446,7 +1457,7 @@
    "tekst": "Ble tidligere i dag intervjuet av P3 Pønsj om vold og trusler i skolen, et tema som har fått mye oppmerksomhet etter TV 2s saker om avviksmeldinger. Lenke til episoden i kommentarfeltet.",
    "tid": "2026-11-30T14:15:30.183Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533171856619577345/",
-   "visninger": 646
+   "visninger": 672
   },
   {
    "delinger": 1,
