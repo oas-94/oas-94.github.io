@@ -2,6 +2,28 @@
  "bluesky": [
   {
    "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n5qi2bvglc2g",
+   "kommentarer": 0,
+   "likes": 0,
+   "sitater": 0,
+   "svar": true,
+   "tekst": "PS: Siden er best på PC",
+   "tid": "2026-12-28T15:41:06.282Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n5qi2bvglc2g"
+  },
+  {
+   "delinger": 0,
+   "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n5qhxulkjc2g",
+   "kommentarer": 2,
+   "likes": 2,
+   "sitater": 0,
+   "svar": false,
+   "tekst": "Det har lenge irritert meg hvor dyrt og vanskelig det er å få tak i data om aksjer på Oslo Børs. Jeg har derfor laget en nettside kvartalstall.no, der du kan sammenligne alle selskapene på Oslo Børs. Mulig det ikke er så mange som er interessert i aksjer her inne, men kom gjerne ",
+   "tid": "2026-12-28T15:39:45.217Z",
+   "url": "https://bsky.app/profile/orjansamuelsen.no/post/3n5qhxulkjc2g"
+  },
+  {
+   "delinger": 0,
    "id": "at://did:plc:vqwoze725tzjgh2fycsc3tbr/app.bsky.feed.post/3n5e7vlfo3s2d",
    "kommentarer": 0,
    "likes": 1,
@@ -1435,7 +1457,7 @@
    "tekst": "Interessant innlegg fra Kristian Øen og Sara Brøvig Østby ved NLA Høgskolen i Bergen:",
    "tid": "2026-12-14T16:59:03.829Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538286448152825856/",
-   "visninger": 537
+   "visninger": 542
   },
   {
    "delinger": 0,
@@ -1446,7 +1468,7 @@
    "tekst": "Temaet er alvorlig, men jeg skal ikke late som det ikke er stas å få antatt egen kronikk i Aftenposten. Også i papiravisa da!\n\nDe to hovedpoengene mine i teksten er:\n\n🏥 Vold og trusler i skolen bør først og fremst forstås som et helsespørsmål, der skolene mangler tilstrekkelig h",
    "tid": "2026-12-13T10:53:23.558Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537832036120580096/",
-   "visninger": 880
+   "visninger": 882
   },
   {
    "delinger": 0,
@@ -1457,7 +1479,7 @@
    "tekst": "Ble tidligere i dag intervjuet av P3 Pønsj om vold og trusler i skolen, et tema som har fått mye oppmerksomhet etter TV 2s saker om avviksmeldinger. Lenke til episoden i kommentarfeltet.",
    "tid": "2026-11-30T14:15:30.183Z",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533171856619577345/",
-   "visninger": 678
+   "visninger": 680
   },
   {
    "delinger": 1,
